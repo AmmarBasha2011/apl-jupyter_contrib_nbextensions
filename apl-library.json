@@ -1,0 +1,20 @@
+{
+  "name": "jupyter_contrib_nbextensions",
+  "package": "jupyter-contrib-nbextensions",
+  "version": "1.0.0",
+  "title": "مكتبة jupyter_contrib_nbextensions — مكتبة jupyter_contrib_nbextensions للغة APL للغة APL",
+  "description": "مكتبة jupyter_contrib_nbextensions للغة APL. كلمات عربية للغة APL تلف حزمة jupyter_contrib_nbextensions.",
+  "entry": "jupyter_contrib_nbextensions_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jupyter-contrib-nbextensions"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jupyter_contrib_nbextensions"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jupyter_contrib_nbextensions"
+}
